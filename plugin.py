@@ -13,7 +13,7 @@
 # 1.3.0 Added webservice getCEPTBattery() for multiple charge and discharge periods
 #
 """
-<plugin key="CEPT" name="CEPT" author="Syds Post" version="1.3.0" wikilink="" externallink="">
+<plugin key="CEPT" name="CEPT" author="Syds Post" version="1.3.0" wikilink="" externallink="https://www.sydspost.nl/index.php/2025/12/28/cheapest-energy-prices-today/">
     <description>
         <h2>CEPT</h2><br/>
         This plugin determines cheapest energy prices during given duration within the next 24 hours and creates/update tekst devices which can be used to trigger other devices<br/>
